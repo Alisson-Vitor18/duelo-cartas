@@ -1,10 +1,10 @@
-# 🃏 Duelo de Cartas
+# Duelo de Cartas
 
 Jogo de batalha por turnos desenvolvido em **Haskell**, utilizando a biblioteca **Gloss** para a interface gráfica.
 
 O jogador seleciona cinco cartas para enfrentar uma equipe controlada pelo computador. Cada personagem possui atributos e habilidades especiais próprios. Além das cartas de combate, o jogo conta com **cartas de suporte**, que permitem recuperar vida, proteger personagens e aumentar seu poder de ataque.
 
-## 📋 Requisitos
+## Requisitos
 
 Para executar o projeto, é necessário ter:
 
@@ -15,7 +15,7 @@ Para executar o projeto, é necessário ter:
 - FreeGLUT 64 bits.
 - Visual Studio Code (opcional, recomendado para desenvolvimento).
 
-## 🛠️ 1. Instalação do ambiente Haskell
+## 1. Instalação do ambiente Haskell
 
 ### Instalar o GHCup
 
@@ -61,7 +61,7 @@ As versões esperadas são:
 - GHC: 9.10.3
 - Cabal: 3.16.1.0
 
-## 🎮 2. Instalação do FreeGLUT
+## 2. Instalação do FreeGLUT
 
 O projeto utiliza Gloss para renderizar a interface gráfica.
 
@@ -77,7 +77,7 @@ Após a instalação:
 
 Sem essa biblioteca, o projeto pode compilar, mas apresentar erros ao tentar abrir a janela do jogo.
 
-## 📥 3. Clonar o repositório
+## 3. Clonar o repositório
 
 Abra o PowerShell na pasta em que deseja armazenar o projeto.
 
@@ -95,7 +95,7 @@ Entre na pasta:
 cd duelo-de-cartas
 ```
 
-## 📦 4. Instalar as dependências
+## 4. Instalar as dependências
 
 O projeto utiliza as seguintes bibliotecas Haskell:
 
@@ -116,7 +116,7 @@ cabal build
 
 O Cabal identificará e instalará automaticamente as dependências Haskell necessárias.
 
-## ▶️ 5. Executar o jogo
+## 5. Executar o jogo
 
 Após a instalação das dependências, execute:
 
@@ -126,7 +126,7 @@ cabal run
 
 A janela do Duelo de Cartas deverá ser aberta.
 
-## 📁 6. Estrutura do projeto
+## 6. Estrutura do projeto
 
 A organização dos arquivos é a seguinte:
 
@@ -166,7 +166,7 @@ duelo-de-cartas/
 
 **Atenção:** a pasta `assets` é indispensável para o funcionamento do jogo. Não remova nem altere os caminhos das imagens sem atualizar as referências no código.
 
-## 🃏 7. Sobre o jogo
+## 7. Sobre o jogo
 
 O Duelo de Cartas possui:
 
@@ -193,7 +193,7 @@ Além das cartas de personagens, o jogo possui três cartas de suporte, que ofer
 
 As cartas de suporte complementam as estratégias de combate, permitindo que o jogador utilize recursos adicionais para favorecer sua equipe.
 
-## 🔧 8. Desenvolvimento
+## 8. Desenvolvimento
 
 Para modificar o projeto, recomendamos utilizar o Visual Studio Code com a extensão Haskell.
 
@@ -223,7 +223,7 @@ cabal clean
 
 Remove os arquivos de compilação gerados.
 
-## 🐛 9. Problemas comuns
+## 9. Problemas comuns
 
 ### Erro ao abrir a janela do jogo
 
@@ -248,9 +248,9 @@ Verifique a instalação do GHCup e se os diretórios das ferramentas estão con
 
 ---
 
-## 👨‍💻 Projeto acadêmico
+## Projeto acadêmico
 
-Desenvolvido como projeto em equipe, utilizando a linguagem Haskell.
+Desenvolvido em equipe como projeto para apresentação na disciplina de **Paradigmas de Programação**, do Instituto Federal Goiano – Câmpus Iporá, utilizando a linguagem Haskell.
 
 **Tecnologias:** Haskell, GHC, Cabal, Gloss, Gloss-Juicy e FreeGLUT.
 
